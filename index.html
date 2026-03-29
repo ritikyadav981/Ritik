@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cravings Eliminator | Food Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-circle"></div>
+      <p class="loader-text">Cravings Eliminator</p>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Floating Particles -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🍽</span>
+      <span class="logo-text">Cravings Eliminator</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Fresh &amp; Delicious</div>
+      <h1 class="hero-title">
+        <span class="line">Eliminate</span>
+        <span class="line accent">Every</span>
+        <span class="line">Craving.</span>
+      </h1>
+      <p class="hero-subtitle">Where taste meets perfection. Handcrafted meals that satisfy your deepest food desires — every single bite.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">
+          <span>Explore Menu</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Order Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Menu Items</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4.9★</span>
+          <span class="stat-label">Rating</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-3d" id="hero3d">
+        <div class="card-face card-front">
+          <div class="food-emoji-big">🍔</div>
+          <div class="food-label">Signature Burgers</div>
+        </div>
+      </div>
+      <div class="orbit orbit-1"><div class="orbit-dot">🍕</div></div>
+      <div class="orbit orbit-2"><div class="orbit-dot">🍜</div></div>
+      <div class="orbit orbit-3"><div class="orbit-dot">🧁</div></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-label">✦ Our Story</div>
+    <h2 class="section-title">More Than Just Food</h2>
+    <div class="about-grid">
+      <div class="about-card reveal" style="--delay:0s">
+        <div class="about-icon">🔥</div>
+        <h3>Freshly Made</h3>
+        <p>Every dish is prepared fresh daily using locally sourced ingredients. No shortcuts, no compromises.</p>
+      </div>
+      <div class="about-card reveal" style="--delay:0.15s">
+        <div class="about-icon">💎</div>
+        <h3>Premium Quality</h3>
+        <p>We believe everyone deserves restaurant-quality meals. That's why we obsess over every ingredient.</p>
+      </div>
+      <div class="about-card reveal" style="--delay:0.3s">
+        <div class="about-icon">⚡</div>
+        <h3>Fast Delivery</h3>
+        <p>Hot meals delivered straight to your door. Because great food shouldn't keep you waiting.</p>
+      </div>
+      <div class="about-card reveal" style="--delay:0.45s">
+        <div class="about-icon">❤️</div>
+        <h3>Made With Love</h3>
+        <p>Each recipe is crafted with passion and care. You can taste the difference that love makes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <div class="section-label">✦ Our Specialties</div>
+    <h2 class="section-title">Taste The Best</h2>
+    <div class="menu-grid">
+      <div class="menu-card reveal" style="--delay:0s">
+        <div class="menu-img">🍔</div>
+        <div class="menu-info">
+          <h3>Classic Smash Burger</h3>
+          <p>Double smash patty, cheddar, lettuce, tomato &amp; our secret sauce</p>
+          <div class="menu-footer">
+            <span class="price">₹199</span>
+            <button class="order-btn">Add <i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="--delay:0.1s">
+        <div class="menu-img">🍕</div>
+        <div class="menu-info">
+          <h3>Loaded Pizza</h3>
+          <p>Crispy thin crust, loaded with veggies, cheese pulls guaranteed</p>
+          <div class="menu-footer">
+            <span class="price">₹249</span>
+            <button class="order-btn">Add <i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="--delay:0.2s">
+        <div class="menu-img">🍜</div>
+        <div class="menu-info">
+          <h3>Spicy Noodle Bowl</h3>
+          <p>Rich broth, hand-pulled noodles, topped with crispy onions</p>
+          <div class="menu-footer">
+            <span class="price">₹179</span>
+            <button class="order-btn">Add <i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="--delay:0.3s">
+        <div class="menu-img">🧁</div>
+        <div class="menu-info">
+          <h3>Velvet Cupcake</h3>
+          <p>Soft red velvet with cream cheese frosting, a sweet finale</p>
+          <div class="menu-footer">
+            <span class="price">₹99</span>
+            <button class="order-btn">Add <i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="--delay:0.4s">
+        <div class="menu-img">🌮</div>
+        <div class="menu-info">
+          <h3>Crunchy Tacos</h3>
+          <p>Spiced filling, fresh salsa, sour cream &amp; crunchy shells</p>
+          <div class="menu-footer">
+            <span class="price">₹159</span>
+            <button class="order-btn">Add <i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card reveal" style="--delay:0.5s">
+        <div class="menu-img">🥗</div>
+        <div class="menu-info">
+          <h3>Garden Fresh Bowl</h3>
+          <p>Seasonal greens, roasted veggies, house vinaigrette &amp; nuts</p>
+          <div class="menu-footer">
+            <span class="price">₹149</span>
+            <button class="order-btn">Add <i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-label">✦ Get In Touch</div>
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <h3>Reach Out Anytime</h3>
+        <p>Have questions or want to place a special order? We're just a message away.</p>
+        <div class="contact-cards">
+          <a href="https://wa.me/919817958823" target="_blank" class="contact-card">
+            <div class="contact-card-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <span class="contact-card-label">WhatsApp</span>
+              <span class="contact-card-value">+91 98179 58823</span>
+            </div>
+          </a>
+          <a href="mailto:raoshab7408@gmail.com" class="contact-card">
+            <div class="contact-card-icon email"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="contact-card-label">Email</span>
+              <span class="contact-card-value">raoshab7408@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://instagram.com/ritikyadav_31" target="_blank" class="contact-card">
+            <div class="contact-card-icon insta"><i class="fa-brands fa-instagram"></i></div>
+            <div>
+              <span class="contact-card-label">Instagram</span>
+              <span class="contact-card-value">@ritikyadav_31</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal" style="--delay:0.2s">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Your Phone" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Order or Message" class="form-input" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-icon">🍽</span>
+        <span class="logo-text">Cravings Eliminator</span>
+      </div>
+      <p class="footer-tagline">Turning hunger into happiness, one plate at a time.</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/919817958823" target="_blank" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:raoshab7408@gmail.com" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://instagram.com/ritikyadav_31" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cravings Eliminator · Owned by <strong>Ritik Rao</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
